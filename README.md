@@ -4,9 +4,10 @@
 
 [Watch the demo](https://youtu.be/zj5VMQE8P9Q) · [Simulation guide](simulation/README.md) · [Runbook](docs/RUNBOOK.md)
 
-We built AirPost at Soongsil University's Network Computing Lab to deliver parcels
-by drone. A user registers a parcel in the web app and follows the flight on a
-map. At the delivery point, the drone lowers the parcel on a winch.
+We built the first AirPost prototype in 2021 at Soongsil University's Network
+Computing Lab (NC Lab). Users could register a parcel in the web app and
+track the drone on a map. At the delivery point, the drone lowered the parcel
+on a winch.
 
 ## The 2021 prototype
 
@@ -27,9 +28,9 @@ AirPost received the Silver Prize at Soongsil University's 39th Hyungnam Science
 
 ## Current implementation
 
-The current repository includes a ROS 2 controller and a simulator built
-with PX4 v1.17 and Gazebo Harmonic. The two simulation options exercise
-different flight software.
+I now use AI coding tools to help fix bugs and improve AirPost. The current
+version includes a ROS 2 controller and a simulator built with PX4 v1.17
+and Gazebo Harmonic. The two simulations use different flight software.
 
 | Simulation | Flight software | Reported test |
 |---|---|---|
