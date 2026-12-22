@@ -1,5 +1,7 @@
 # AirPost
 
+<p align="center"><img src="./README.assets/airpost_logo.png" alt="AirPost" width="420"></p>
+
 [Watch the demo](https://youtu.be/zj5VMQE8P9Q) · [Simulation guide](simulation/README.md) · [Runbook](docs/RUNBOOK.md)
 
 We built AirPost at Soongsil University's Network Computing Lab to deliver parcels
@@ -123,3 +125,5 @@ marker centers. Other runs recorded offsets of about 70 cm. The autopilot's
 position estimate can differ from the simulated position, so use the Gazebo
 measurements when comparing runs. See the [test notes](docs/FUTURE_WORK.md)
 for the remaining checks.
+
+<p align="right"><img src="./README.assets/NCLab_logo.png" alt="Network Computing Lab, Soongsil University" width="180"></p>
