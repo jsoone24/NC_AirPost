@@ -39,12 +39,12 @@ with the current ROS 2 system on physical hardware remains [untested](docs/FUTUR
 
 ### How an order moves through the system
 
-1. The [web app](AirPost_UI) submits a delivery request. The [backend](AirPost_Backend) assigns an available drone and publishes the flight order over MQTT.
+1. The [web app](https://github.com/SSU-NC-22/AirPost_UI/tree/3b3030eeb45d548f6f49086cc3454095a4450138) submits a delivery request. The [backend](https://github.com/SSU-NC-22/AirPost_Backend/tree/32120ae63012987c0a71914b54ada54bc97cc687) assigns an available drone and publishes the flight order over MQTT.
 2. The selected controller flies to the drop site, lowers the parcel and continues to a landing station. A downward-facing camera locates the AprilTag for landing.
 3. The tracking service sends position updates to the map over WebSocket. The demo sends the delivery notification to MailHog.
 
-The [drone](AirPost_Drone) and [station](AirPost_Station) also publish telemetry.
-[AirPost Sink](AirPost_Sink) forwards it from MQTT to Kafka. The backend
+The [drone](https://github.com/SSU-NC-22/AirPost_Drone/tree/6e03835bcab80efece9807bafda01ccf2e4e1f33) and [station](https://github.com/SSU-NC-22/AirPost_Station/tree/b9acdf8aa3f6b3c8884b2fe036795460b382aae6) also publish telemetry.
+[AirPost Sink](https://github.com/SSU-NC-22/AirPost_Sink/tree/d0c136e80375ca6a2d9001beebc38cf2f8e3f618) forwards it from MQTT to Kafka. The backend
 processes these events and stores readings in Elasticsearch for display in Kibana.
 
 ## Run a simulation
